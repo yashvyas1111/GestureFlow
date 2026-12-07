@@ -1,0 +1,30 @@
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Machine Learning
+*.pkl
+*.joblib
+*.h5
+*.pt
+
+# Dataset
+ai-engine/dataset/
+
+# Environment variables
+.env
+.env.*
+
+# IDE
+.vscode/
+
+# OS
+.DS_Store
+
+# Node.js
+node_modules/
+.next/
+dist/
