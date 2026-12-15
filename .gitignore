@@ -28,3 +28,9 @@ ai-engine/dataset/
 node_modules/
 .next/
 dist/
+
+# Local training dataset
+dataset/
+
+# Generated ML reports
+ai-engine/reports/
